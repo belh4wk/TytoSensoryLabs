@@ -21,6 +21,7 @@
     @media(max-width:540px){ .tyto-footer-grid{grid-template-columns:1fr;}.tyto-footer-grid>:first-child{grid-column:auto;}.tyto-footer-bottom{flex-direction:column;} }
   `;
   document.head.appendChild(style);
+
   const footer = document.createElement('footer');
   footer.className = 'tyto-site-footer';
   footer.innerHTML = `
@@ -29,9 +30,10 @@
         <div><a class="tyto-footer-brand" href="index.html">Tyto Sensory Labs</a><p class="tyto-footer-copy">Exploring how meaningful patterns in complex systems can be interpreted, translated and expressed through the sensory channels available to the receiver.</p><p class="tyto-footer-copy"><strong style="color:#d7c69f">Preserve meaning. Adapt the carrier.</strong></p></div>
         <div><p class="tyto-footer-heading">Explore</p><div class="tyto-footer-links"><a href="mcp4h.html">MCP4H</a><a href="mcp4sh.html">MCP4SH</a><a href="ocpf.html">OCPF</a></div></div>
         <div><p class="tyto-footer-heading">Updates</p><div class="tyto-footer-links"><a href="labnotes.html">Lab Notes</a><a href="reviews.html">Reviews</a><a href="https://github.com/belh4wk/MCP4SH/releases" target="_blank" rel="noopener noreferrer">MCP4SH releases</a></div></div>
-        <div><p class="tyto-footer-heading">Contact</p><div class="tyto-footer-links"><a href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">Support / contact</a><a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a><a href="reviews.html#leave-review">Leave a review</a></div></div>
+        <div><p class="tyto-footer-heading">Contact</p><div class="tyto-footer-links"><a href="connect.html">Connect</a><a href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">Support / contact</a><a href="${REPO_URL}" target="_blank" rel="noopener noreferrer">GitHub</a><a href="reviews.html#leave-review">Leave a review</a></div></div>
       </div>
       <div class="tyto-footer-bottom"><span>© ${new Date().getFullYear()} Tyto Sensory Labs. Product names and trademarks remain the property of their respective owners.</span><span><a href="${SUPPORT_URL}" target="_blank" rel="noopener noreferrer">Independent project; public support via GitHub</a></span></div>
     </div>`;
+
   document.body.appendChild(footer);
 })();
